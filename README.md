@@ -1,5 +1,5 @@
 # From Timber to Tokyo
 
-Application website of Jobin George Kachora.
+Application website of Jobin George Kachora, civil engineer and PhD candidate, for the UNIQLO Global Management Program 2027.
 
-To publish on GitHub Pages: upload every file in this folder (including the `img` folder) to a public repository named `<your-username>.github.io`. The site appears at `https://<your-username>.github.io` within a few minutes.
+Live at https://jobinkachora.github.io/from-timber-to-tokyo/
